@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — Trading Insights</title>
+  <style>
+    :root {
+      --bg: #0a0e1a;
+      --surface: #111827;
+      --border: #1f2937;
+      --accent: #f59e0b;
+      --accent2: #10b981;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --heading: #f9fafb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+    header {
+      background: linear-gradient(135deg, #0a0e1a 0%, #111827 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 24px 24px;
+      text-align: center;
+    }
+    .logo-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .logo-icon {
+      width: 36px; height: 36px;
+      background: var(--accent);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .app-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--heading);
+      letter-spacing: 0.5px;
+    }
+    .page-title {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--heading);
+      margin-top: 8px;
+    }
+    .last-updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(245,158,11,0.15);
+      border: 1px solid rgba(245,158,11,0.4);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 10px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+    .intro-card {
+      background: rgba(16,185,129,0.08);
+      border: 1px solid rgba(16,185,129,0.25);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 32px;
+      color: #a7f3d0;
+      font-size: 14px;
+    }
+    .intro-card strong { color: #6ee7b7; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    section h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--heading);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    section h2 .num {
+      width: 26px; height: 26px;
+      background: var(--accent);
+      color: #000;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    section p { color: var(--text); margin-bottom: 10px; font-size: 14px; }
+    section p:last-child { margin-bottom: 0; }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0;
+    }
+    ul li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 7px;
+      font-size: 14px;
+      color: var(--text);
+    }
+    ul li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 11px;
+      top: 1px;
+    }
+    .warn-card {
+      background: rgba(239,68,68,0.08);
+      border: 1px solid rgba(239,68,68,0.3);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      color: #fca5a5;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .warn-card strong { color: #f87171; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    @media (max-width: 480px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    .contact-item {
+      background: rgba(245,158,11,0.07);
+      border: 1px solid rgba(245,158,11,0.2);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .contact-item .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .contact-item .value {
+      font-size: 14px;
+      color: var(--heading);
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    a { color: var(--accent2); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-row">
+    <div class="logo-icon">📈</div>
+    <span class="app-name">Trading Insights</span>
+  </div>
+  <div class="page-title">Privacy Policy</div>
+  <div class="last-updated">Last Updated: June 2025</div>
+  <div class="badge">Effective Immediately</div>
+</header>
+
+<main>
+
+  <div class="intro-card">
+    <strong>Your privacy matters to us.</strong> This Privacy Policy explains how Trading Insights ("we," "us," or "our") collects, uses, and protects your personal information when you use our mobile application. By using the app, you agree to this policy.
+  </div>
+
+  <!-- 1. Information We Collect -->
+  <section>
+    <h2><span class="num">1</span> Information We Collect</h2>
+    <p>We collect the following types of information when you use Trading Insights:</p>
+    <p><strong style="color:#f9fafb">Account Information:</strong></p>
+    <ul>
+      <li>Full name and email address (required for registration)</li>
+      <li>Password (stored securely via Firebase Authentication — never stored in plain text)</li>
+      <li>Profile details you provide during onboarding</li>
+    </ul>
+    <p><strong style="color:#f9fafb">Device Information:</strong></p>
+    <ul>
+      <li>Device model, OS version, and unique device identifier</li>
+      <li>Used for device registration and license verification</li>
+      <li>App version and installation information</li>
+    </ul>
+    <p><strong style="color:#f9fafb">Usage &amp; Activity Data:</strong></p>
+    <ul>
+      <li>Trading signals viewed and subscribed to</li>
+      <li>Expert Advisor (EA) download and usage history</li>
+      <li>In-app navigation and feature usage</li>
+    </ul>
+    <p><strong style="color:#f9fafb">Payment &amp; Subscription Data:</strong></p>
+    <ul>
+      <li>Subscription plan and status</li>
+      <li>Payment transaction history (payment amounts, dates)</li>
+      <li>We do <strong>not</strong> store credit card or bank account numbers</li>
+    </ul>
+  </section>
+
+  <!-- 2. How We Use Your Information -->
+  <section>
+    <h2><span class="num">2</span> How We Use Your Information</h2>
+    <p>We use your information solely to provide and improve our services:</p>
+    <ul>
+      <li>Authenticate your account and verify your identity</li>
+      <li>Provide trading signals, EA downloads, and subscription features</li>
+      <li>Process subscription payments and manage your plan</li>
+      <li>Send important notifications (signals, app updates, account alerts)</li>
+      <li>Verify device registration for license enforcement</li>
+      <li>Provide customer support via WhatsApp and email</li>
+      <li>Improve app performance and fix bugs</li>
+      <li>Comply with legal obligations</li>
+    </ul>
+    <p><strong style="color:#f9fafb">We do NOT:</strong></p>
+    <ul>
+      <li>Sell your personal data to third parties</li>
+      <li>Use your data for advertising purposes</li>
+      <li>Share your data with unauthorized third parties</li>
+    </ul>
+  </section>
+
+  <!-- 3. Third-Party Services -->
+  <section>
+    <h2><span class="num">3</span> Third-Party Services We Use</h2>
+    <p>We use trusted third-party services to operate our app. Each has its own privacy policy:</p>
+    <ul>
+      <li><strong style="color:#f9fafb">Firebase (Google LLC)</strong> — Authentication, real-time database, push notifications (FCM), and cloud functions. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+      <li><strong style="color:#f9fafb">Google Play Services</strong> — App delivery and in-app billing on Android. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+      <li><strong style="color:#f9fafb">WhatsApp</strong> — Customer support communications only; initiated by user. <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank">WhatsApp Privacy Policy</a></li>
+    </ul>
+    <p>These services may collect and process your data according to their own policies. We only share the minimum data necessary for these services to function.</p>
+  </section>
+
+  <!-- 4. Data Storage & Security -->
+  <section>
+    <h2><span class="num">4</span> Data Storage &amp; Security</h2>
+    <p>Your data is stored securely on Google Firebase servers (Google Cloud infrastructure). We implement the following security measures:</p>
+    <ul>
+      <li>All data transmission is encrypted using HTTPS/TLS</li>
+      <li>Passwords are hashed — we cannot view your plain-text password</li>
+      <li>Firebase Security Rules restrict unauthorized database access</li>
+      <li>API endpoints require authenticated Bearer tokens (JWT)</li>
+      <li>Device registration prevents unauthorized account sharing</li>
+    </ul>
+    <p>While we take security seriously, no system is 100% immune. Please use a strong, unique password for your account.</p>
+  </section>
+
+  <!-- 5. Data Retention -->
+  <section>
+    <h2><span class="num">5</span> Data Retention</h2>
+    <p>We retain your data for as long as your account is active or as needed to provide services:</p>
+    <ul>
+      <li><strong style="color:#f9fafb">Account data:</strong> Retained while your account is active</li>
+      <li><strong style="color:#f9fafb">Transaction records:</strong> Retained for 7 years for legal/accounting compliance</li>
+      <li><strong style="color:#f9fafb">Device logs:</strong> Retained for up to 90 days</li>
+      <li><strong style="color:#f9fafb">Deleted accounts:</strong> Data removed within 30 days of deletion request</li>
+    </ul>
+    <p>To request account deletion, contact us at <strong style="color:#f9fafb">support@tradinginsights.app</strong>.</p>
+  </section>
+
+  <!-- 6. Push Notifications -->
+  <section>
+    <h2><span class="num">6</span> Push Notifications</h2>
+    <p>We use Firebase Cloud Messaging (FCM) to send you push notifications, including:</p>
+    <ul>
+      <li>New trading signals and market alerts</li>
+      <li>Subscription expiry reminders</li>
+      <li>Important app announcements</li>
+      <li>Account-related notifications</li>
+    </ul>
+    <p>You can disable push notifications at any time from your device settings. Disabling notifications will not affect your core app functionality.</p>
+  </section>
+
+  <!-- 7. Children's Privacy -->
+  <section>
+    <h2><span class="num">7</span> Children's Privacy</h2>
+    <p>Trading Insights is intended for users <strong style="color:#f9fafb">18 years of age or older</strong>. We do not knowingly collect personal information from children under 18. Financial trading involves significant risk and is not suitable for minors.</p>
+    <p>If you believe we have inadvertently collected information from a minor, please contact us immediately and we will delete it promptly.</p>
+  </section>
+
+  <!-- 8. Your Rights -->
+  <section>
+    <h2><span class="num">8</span> Your Rights</h2>
+    <p>You have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong style="color:#f9fafb">Access:</strong> Request a copy of the data we hold about you</li>
+      <li><strong style="color:#f9fafb">Correction:</strong> Update inaccurate or incomplete information</li>
+      <li><strong style="color:#f9fafb">Deletion:</strong> Request deletion of your account and associated data</li>
+      <li><strong style="color:#f9fafb">Portability:</strong> Request your data in a machine-readable format</li>
+      <li><strong style="color:#f9fafb">Objection:</strong> Object to specific types of data processing</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at <strong style="color:#f9fafb">support@tradinginsights.app</strong>. We will respond within 30 days.</p>
+  </section>
+
+  <!-- 9. Financial Disclaimer -->
+  <section>
+    <h2><span class="num">9</span> Important Financial Disclaimer</h2>
+    <div class="warn-card">
+      <strong>⚠️ IMPORTANT:</strong> Trading Insights provides trading signals and tools for <strong>informational and educational purposes only</strong>. We are NOT a registered financial advisor, broker, or investment firm. Nothing in this app constitutes financial advice, investment recommendations, or an offer to buy or sell any financial instrument.
+      <br/><br/>
+      Forex, cryptocurrency, and CFD trading involves substantial risk of loss. Past performance of signals does not guarantee future results. You should only trade with capital you can afford to lose. Always consult a qualified financial advisor before making trading decisions.
+    </div>
+  </section>
+
+  <!-- 10. Changes to Policy -->
+  <section>
+    <h2><span class="num">10</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do:</p>
+    <ul>
+      <li>We will update the "Last Updated" date at the top of this page</li>
+      <li>Significant changes will be notified via push notification or in-app alert</li>
+      <li>Continued use of the app after changes constitutes acceptance</li>
+    </ul>
+    <p>We encourage you to review this policy periodically.</p>
+  </section>
+
+  <!-- 11. Contact Us -->
+  <section>
+    <h2><span class="num">11</span> Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please reach out:</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="label">📧 Email</div>
+        <div class="value">support@tradinginsights.app</div>
+      </div>
+      <div class="contact-item">
+        <div class="label">💬 WhatsApp</div>
+        <div class="value">+92 303 7444 794</div>
+      </div>
+    </div>
+    <p style="margin-top:14px">We aim to respond to all inquiries within <strong style="color:#f9fafb">2 business days</strong>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2025 Trading Insights. All rights reserved.</p>
+  <p style="margin-top:6px"><a href="./terms.html">Terms &amp; Conditions</a> &nbsp;·&nbsp; <a href="./index.html">Home</a></p>
+</footer>
+
+</body>
+</html>
